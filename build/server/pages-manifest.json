@@ -1,0 +1,13 @@
+{
+  "/_app": "pages/_app.js",
+  "/_error": "pages/_error.js",
+  "/_document": "pages/_document.js",
+  "/plane/external": "pages/plane/external.js",
+  "/": "pages/index.js",
+  "/chat": "pages/chat.js",
+  "/projects/[projectId]/created": "pages/projects/[projectId]/created.js",
+  "/plane/internal": "pages/plane/internal.js",
+  "/projects/new/intro": "pages/projects/new/intro.js",
+  "/workspace/[projectId]": "pages/workspace/[projectId].js",
+  "/projects/new/wizard": "pages/projects/new/wizard.js"
+}

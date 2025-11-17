@@ -1,0 +1,6 @@
+// file: jsconfig.json
+{
+  "compilerOptions": {
+    "baseUrl": "."
+  }
+}

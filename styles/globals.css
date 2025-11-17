@@ -1,0 +1,1144 @@
+/* styles/globals.css */
+
+/* Reset básico */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+
+  /* Negro soberano puro, sin destellos */
+  background: #050508;
+  color: #f8ecd6;
+}
+
+/* Links / botones */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  border: none;
+}
+
+/* Layout general */
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+}
+
+.page-inner {
+  width: 100%;
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 32px 20px 40px;
+}
+
+/* Tipografía de lujo */
+
+h1,
+h2,
+h3 {
+  font-family: "Times New Roman", "Georgia", serif;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+h1 {
+  font-size: 1.7rem;
+}
+
+h2 {
+  font-size: 1.2rem;
+}
+
+p {
+  line-height: 1.6;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-muted {
+  opacity: 0.78;
+}
+
+.small {
+  font-size: 0.78rem;
+}
+
+/* Espaciadores */
+
+.spacer-xs {
+  height: 6px;
+}
+
+.spacer-sm {
+  height: 10px;
+}
+
+.spacer-md {
+  height: 18px;
+}
+
+.spacer-lg {
+  height: 30px;
+}
+
+.spacer-xl {
+  height: 46px;
+}
+
+/* HERO ARCANUM (pantalla 1) */
+
+.hero {
+  min-height: calc(100vh - 80px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-logo {
+  width: 220px;
+  max-width: 70vw;
+  margin: 0 auto 18px;
+}
+
+.hero-title {
+  font-size: 1.8rem;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+}
+
+.hero-subtitle {
+  font-size: 0.95rem;
+}
+
+/* GRID básico */
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
+}
+
+@media (max-width: 700px) {
+  .grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ESFERAS de selección */
+
+.sphere-choice {
+  position: relative;
+  border-radius: 24px;
+  padding: 22px 18px 20px;
+  background:
+    radial-gradient(circle at top, rgba(255, 210, 140, 0.22), rgba(6, 3, 1, 0.96));
+  border: 1px solid rgba(255, 214, 160, 0.45);
+  box-shadow: 0 0 22px rgba(0, 0, 0, 0.6);
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease,
+    border-color 0.25s ease, background 0.25s ease;
+  text-align: center;
+}
+
+.sphere-choice:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 32px rgba(255, 210, 150, 0.7);
+  border-color: rgba(255, 231, 180, 0.9);
+  background:
+    radial-gradient(circle at top, rgba(255, 222, 170, 0.32), rgba(7, 4, 1, 0.96));
+}
+
+.sphere-icon-wrap {
+  width: 86px;
+  height: 86px;
+  border-radius: 50%;
+  margin: 0 auto 16px;
+  background:
+    radial-gradient(circle at 25% 15%, #ffffff, #ffdca0 22%, #c5893f 60%, #3b1b05 100%);
+  box-shadow: 0 0 24px rgba(255, 201, 140, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sphere-icon-wrap--secondary {
+  background:
+    radial-gradient(circle at 25% 15%, #ffffff, #ffe39c 22%, #c29a3b 60%, #322205 100%);
+}
+
+.sphere-icon {
+  font-size: 30px;
+}
+
+.sphere-title {
+  font-size: 1rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.sphere-desc {
+  font-size: 0.82rem;
+  opacity: 0.8;
+}
+
+/* Botones */
+
+.btn {
+  border-radius: 999px;
+  padding: 11px 26px;
+  background: linear-gradient(135deg, #4a2a0f, #b87930);
+  border: 1px solid #ffd87c;
+  color: #fff3d5;
+  font-size: 0.78rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: background 0.25s ease, box-shadow 0.25s ease, transform 0.15s ease;
+}
+
+.btn:hover {
+  background: linear-gradient(135deg, #70411b, #d38c35);
+  box-shadow: 0 0 18px rgba(255, 214, 150, 0.7);
+  transform: translateY(-1px);
+}
+
+.btn:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.btn-secondary {
+  border-radius: 999px;
+  padding: 10px 20px;
+  background: transparent;
+  border: 1px solid rgba(230, 202, 150, 0.75);
+  color: #f1dcb0;
+  font-size: 0.75rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.25s ease, box-shadow 0.25s ease, transform 0.15s ease;
+}
+
+.btn-secondary:hover {
+  background: rgba(255, 212, 150, 0.08);
+  box-shadow: 0 0 12px rgba(255, 212, 150, 0.5);
+  transform: translateY(-1px);
+}
+
+/* Tarjetas generales (resto pantallas) */
+
+.card {
+  border-radius: 24px;
+  background:
+    radial-gradient(circle at top, rgba(255, 205, 140, 0.18), rgba(6, 4, 2, 0.96));
+  border: 1px solid rgba(255, 214, 160, 0.35);
+  padding: 20px 18px;
+}
+
+/* Chat y paneles (sin tocar mucho la lógica anterior, solo estética) */
+
+.chat-container {
+  height: calc(100vh - 180px);
+  max-height: 720px;
+  border-radius: 26px;
+  background:
+    radial-gradient(circle at top, rgba(255, 205, 140, 0.16), rgba(4, 3, 2, 0.98));
+  border: 1px solid rgba(255, 214, 160, 0.32);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.chat-messages {
+  flex: 1;
+  padding: 18px 18px 10px;
+  overflow-y: auto;
+}
+
+.chat-message {
+  margin-bottom: 8px;
+  max-width: 78%;
+  padding: 9px 13px;
+  border-radius: 18px;
+  font-size: 0.86rem;
+  line-height: 1.55;
+}
+
+.chat-message.user {
+  margin-left: auto;
+  border-bottom-right-radius: 5px;
+  background: linear-gradient(135deg, #f3c16f, #b26e27);
+  color: #321603;
+}
+
+.chat-message.assistant {
+  margin-right: auto;
+  border-bottom-left-radius: 5px;
+  background: rgba(9, 6, 4, 0.96);
+  border: 1px solid rgba(255, 214, 160, 0.45);
+  color: #f6ead0;
+}
+
+.chat-input-bar {
+  padding: 14px 16px 18px;
+  border-top: 1px solid rgba(255, 214, 160, 0.34);
+  background:
+    radial-gradient(circle at top, rgba(255, 205, 140, 0.18), rgba(3, 2, 1, 0.98));
+}
+
+.input {
+  width: 100%;
+  border-radius: 999px;
+  border: 1px solid #8f7a5c;
+  padding: 10px 16px;
+  background: rgba(7, 4, 2, 0.97);
+  color: #f7ead0;
+  outline: none;
+  font-size: 0.86rem;
+}
+
+.input::placeholder {
+  color: rgba(231, 205, 163, 0.7);
+}
+
+.input:focus {
+  border-color: #ffd87c;
+  box-shadow: 0 0 0 1px rgba(255, 214, 124, 0.4);
+}
+
+/* Split layout chat + proyectos */
+
+.split-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1.25fr);
+  gap: 16px;
+}
+
+@media (max-width: 900px) {
+  .split-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.project-panel {
+  border-radius: 26px;
+  border: 1px solid rgba(255, 214, 160, 0.34);
+  background:
+    radial-gradient(circle at top, rgba(255, 205, 140, 0.22), rgba(6, 4, 2, 0.98));
+  padding: 18px 18px 20px;
+  max-height: calc(100vh - 180px);
+  overflow-y: auto;
+}
+
+/* Fila proyecto */
+
+.project-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 9px 10px;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 214, 160, 0.38);
+  background: linear-gradient(
+    135deg,
+    rgba(15, 9, 5, 0.96),
+    rgba(6, 3, 2, 0.98)
+  );
+}
+
+.project-row-active {
+  background: radial-gradient(circle at top, rgba(255, 214, 160, 0.22), #140804);
+}
+
+.project-dot {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 25% 15%, #ffffff, #ffd99f 25%, #b37a34 60%, #3a1d07 100%);
+}
+
+.sphere-hover:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 0 42px rgba(255, 220, 170, 0.9),
+    inset 0 0 28px rgba(255, 255, 255, 0.25);
+}
+
+/* Animación suave del logo (órbita lenta) */
+@keyframes logoSpinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.logo-orbit {
+  animation: logoSpinSlow 28s linear infinite;
+  transform-origin: center center;
+}
+
+/* Respiración de las esferas al hover */
+@keyframes spherePulse {
+  0% {
+    transform: translateY(0) scale(1);
+    box-shadow:
+      0 0 30px rgba(255, 225, 180, 0.85),
+      inset 0 0 26px rgba(255, 240, 210, 0.7);
+  }
+  50% {
+    transform: translateY(-6px) scale(1.06);
+    box-shadow:
+      0 0 42px rgba(255, 235, 200, 0.95),
+      inset 0 0 30px rgba(255, 255, 255, 0.35);
+  }
+  100% {
+    transform: translateY(0) scale(1);
+    box-shadow:
+      0 0 30px rgba(255, 225, 180, 0.85),
+      inset 0 0 26px rgba(255, 240, 210, 0.7);
+  }
+}
+
+.sphere-hover:hover {
+  animation: spherePulse 1.4s ease-in-out infinite;
+}
+
+.external-background {
+  position: relative;
+  min-height: 100vh;
+  padding-top: 36px;
+  padding-bottom: 40px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  /* Base: negro soberano */
+  background: #050508;
+  overflow: hidden;
+}
+
+.external-background {
+  position: relative;
+  min-height: 100vh;
+  padding-top: 36px;
+  padding-bottom: 40px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  /* Base: negro soberano */
+  background: #050508;
+  overflow: hidden;
+}
+
+/* Capa de estrellas + nebulosa dorada muy tenue */
+.external-background::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+
+  /* Estrellas + nebulosa:
+     - pequeñas chispas blancas
+     - algunos puntos dorados
+     - dos nebulosas doradas muy suaves laterales
+  */
+  background:
+    /* estrella blanca fina */
+    radial-gradient(circle at 10% 15%, rgba(255,255,255,0.4) 0, transparent 1px),
+    radial-gradient(circle at 35% 4%, rgba(255,255,255,0.35) 0, transparent 1.5px),
+    radial-gradient(circle at 78% 12%, rgba(255,255,255,0.42) 0, transparent 1px),
+    radial-gradient(circle at 62% 26%, rgba(255,255,255,0.3) 0, transparent 1px),
+    radial-gradient(circle at 18% 42%, rgba(255,255,255,0.32) 0, transparent 1.4px),
+    radial-gradient(circle at 82% 38%, rgba(255,255,255,0.36) 0, transparent 1.2px),
+    radial-gradient(circle at 25% 70%, rgba(255,255,255,0.32) 0, transparent 1.4px),
+    radial-gradient(circle at 73% 78%, rgba(255,255,255,0.4) 0, transparent 1.3px),
+
+    /* estrellas doradas muy suaves */
+    radial-gradient(circle at 55% 18%, rgba(255,220,160,0.38) 0, transparent 1.6px),
+    radial-gradient(circle at 8% 60%, rgba(255,210,150,0.32) 0, transparent 1.4px),
+    radial-gradient(circle at 90% 65%, rgba(255,220,170,0.35) 0, transparent 1.6px),
+
+    /* nebulosa dorada izquierda */
+    radial-gradient(circle at -190% 22%, rgba(210,160,95,0.18) 0, transparent 60%),
+    /* nebulosa dorada derecha */
+    radial-gradient(circle at 10% 40%, rgba(210,160,95,0.18) 0, transparent 60%);
+  opacity: 0.9;
+}
+
+/* Fondo de invocación · negro soberano puro */
+.invoke-background {
+  position: relative;
+  min-height: 100vh;
+  padding-top: 40px;
+  padding-bottom: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  background: #050508;  /* negro soberano */
+  overflow: hidden;
+}
+
+/* Desactivamos nebulosa y partículas para esta pantalla */
+.invoke-background::before,
+.invoke-background::after {
+  content: none;
+}
+
+
+@keyframes logoBreath {
+  0% {
+    transform: scale(1);
+    filter: drop-shadow(0 0 6px rgba(255, 200, 150, 0.35));
+  }
+  50% {
+    transform: scale(1.02);
+    filter: drop-shadow(0 0 14px rgba(255, 215, 170, 0.6));
+  }
+  100% {
+    transform: scale(1);
+    filter: drop-shadow(0 0 6px rgba(255, 200, 150, 0.35));
+  }
+}
+
+.logo-breath {
+  animation: logoBreath 18s ease-in-out infinite;
+}
+
+
+/* Esfera de creación tipo cristal */
+.creation-orb {
+  width: 190px;
+  height: 190px;
+  border-radius: 50%;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* núcleo + aro exterior, franja intermedia transparente */
+  background:
+    radial-gradient(
+      circle,
+      rgba(255, 222, 180, 0.95) 0%,
+      rgba(255, 210, 160, 0.45) 18%,
+      transparent 34%
+    ),
+    radial-gradient(
+      circle,
+      transparent 58%,
+      rgba(255, 220, 170, 0.6) 78%,
+      transparent 90%
+    );
+  box-shadow:
+    0 0 22px rgba(255, 210, 170, 0.55),
+    0 0 40px rgba(255, 200, 150, 0.35);
+  overflow: visible;
+}
+
+/* núcleo de luz que late */
+@keyframes orbCore {
+  0% {
+    opacity: 0.5;
+    transform: scale(0.8);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+  100% {
+    opacity: 0.5;
+    transform: scale(0.8);
+  }
+}
+
+.creation-orb-core {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #ffdca0 0%, #f4b061 40%, #8a4b16 100%);
+  box-shadow:
+    0 0 14px rgba(255, 220, 170, 0.9),
+    0 0 20px rgba(255, 220, 170, 0.7);
+  animation: orbCore 3.4s ease-in-out infinite;
+}
+
+.guide-button {
+  border-radius: 999px;
+  border: 1px solid #ffd87c;
+  padding: 12px 34px;
+  margin-top: 20px;
+  background: linear-gradient(135deg, #3a2310, #a96e2d);
+  color: #fff3d5;
+  font-size: 0.9rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  box-shadow:
+    0 0 14px rgba(255, 210, 150, 0.55),
+    0 0 26px rgba(255, 200, 140, 0.35);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+
+/* halo radial al hover */
+.guide-button::before {
+  content: "";
+  position: absolute;
+  inset: -40%;
+  background: radial-gradient(circle, rgba(255, 245, 215, 0.22) 0%, transparent 60%);
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.guide-button:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow:
+    0 0 32px rgba(255, 220, 170, 0.9),
+    0 0 60px rgba(255, 210, 150, 0.65);
+}
+
+.guide-button:hover::before {
+  opacity: 1;
+}
+
+/* Fondo pantalla 4 · Guía de Creación (negro soberano) */
+.wizard-background {
+  position: relative;
+  min-height: 100vh;
+  padding-top: 40px;
+  padding-bottom: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #050508; /* negro puro */
+  overflow: hidden;
+}
+
+/* Sin capa amarilla de fondo por ahora */
+.wizard-background::before {
+  content: none;
+}
+
+/* (el resto de estilos se mantienen igual) */
+
+/* Círculo central con los 5 pilares */
+.creation-wheel {
+  position: relative;
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 214, 160, 0.45);
+  background:
+    radial-gradient(circle at 50% 20%, rgba(255, 220, 160, 0.10) 0%, rgba(12, 8, 5, 0.96) 55%, #050508 100%);
+  box-shadow:
+    0 0 32px rgba(255, 210, 170, 0.35),
+    inset 0 0 28px rgba(0, 0, 0, 0.85);
+  margin: 32px auto 24px;
+}
+
+/* Líneas cruzadas internas */
+.creation-wheel::before,
+.creation-wheel::after {
+  content: "";
+  position: absolute;
+  background: linear-gradient(to bottom, rgba(255, 214, 160, 0.2), rgba(100, 70, 40, 0.2));
+  left: 50%;
+  top: 14%;
+  bottom: 14%;
+  width: 1px;
+}
+
+.creation-wheel::after {
+  top: 50%;
+  bottom: auto;
+  left: 14%;
+  right: 14%;
+  width: auto;
+  height: 1px;
+}
+
+/* Núcleo de energía */
+.wheel-core {
+  position: absolute;
+  inset: 50%;
+  transform: translate(-50%, -50%);
+  width: 78px;
+  height: 78px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #ffdca0 0%, #f4b061 40%, #8a4b16 100%);
+  box-shadow:
+    0 0 16px rgba(255, 220, 170, 0.9),
+    0 0 30px rgba(255, 200, 150, 0.7);
+}
+
+/* Animación del núcleo (se mantiene igual) */
+@keyframes wheelCorePulse {
+  0% {
+    transform: translate(-50%, -50%) scale(0.96);
+    opacity: 0.8;
+  }
+  50% {
+    transform: translate(-50%, -50%) scale(1.04);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(0.96);
+    opacity: 0.8;
+  }
+}
+
+.wheel-core {
+  animation: wheelCorePulse 3.6s ease-in-out infinite;
+}
+
+/* Segmentos del círculo */
+.wheel-segment {
+  position: absolute;
+  text-align: center;
+  color: #f5e2bd;
+  font-size: 0.9rem;
+}
+
+.wheel-segment-title {
+  font-family: "Times New Roman", serif;
+  font-size: 1rem;
+}
+
+.wheel-icon {
+  font-size: 1.1rem;
+  margin-bottom: 4px;
+}
+
+/* Reposición de los 4 iconos para que queden más cerca del borde (como tus X azules) */
+.segment-intencion {
+  top: 15%;
+  left: 30%;
+  transform: translateX(-50%);
+}
+
+.segment-firma {
+  left: 32%;
+  top: 70%;
+  transform: translate(-50%, -50%);
+}
+
+.segment-estructura {
+  right: 30%;
+  top: 25%;
+  transform: translate(50%, -50%);
+}
+
+.segment-crono {
+  bottom: 22%;
+  left: 70%;
+  transform: translateX(-50%);
+}
+
+/* Zona lateral de texto espiritual */
+.wizard-side-text {
+  font-family: "Times New Roman", serif;
+  font-size: 0.95rem;
+  color: #f3ddb3;
+  max-width: 220px;
+}
+
+/* Botón Manifestar creación (pantalla 4) */
+.manifest-button {
+  border-radius: 999px;
+  border: 1px solid #ffd87c;
+  padding: 13px 40px;
+  margin-top: 32px;
+  background: linear-gradient(135deg, #3a2310, #a96e2d);
+  color: #fff3d5;
+  font-size: 1rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow:
+    0 0 18px rgba(255, 210, 150, 0.6),
+    0 0 36px rgba(255, 200, 140, 0.45);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.manifest-button:hover {
+  transform: translateY(-2px) scale(1.01);
+  box-shadow:
+    0 0 26px rgba(255, 220, 170, 0.85),
+    0 0 50px rgba(255, 210, 150, 0.65);
+}
+
+/* Fondo negro con estrellas para la pantalla manifestada */
+.manifest-background {
+  min-height: 100vh;
+  background: #050508;
+  position: relative;
+  overflow: hidden;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Estrellas pequeñas dispersas */
+.manifest-background::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  /* Estrellas blancas pequeñas, dispersas en todo el lienzo */
+  background:
+    radial-gradient(circle at 8% 12%, rgba(255,255,255,0.6) 0, transparent 1.3px),
+    radial-gradient(circle at 22% 30%, rgba(255,255,255,0.45) 0, transparent 1.5px),
+    radial-gradient(circle at 40% 18%, rgba(255,255,255,0.55) 0, transparent 1.2px),
+    radial-gradient(circle at 65% 10%, rgba(255,255,255,0.5) 0, transparent 1.4px),
+    radial-gradient(circle at 82% 22%, rgba(255,255,255,0.55) 0, transparent 1.4px),
+
+    radial-gradient(circle at 12% 55%, rgba(255,255,255,0.45) 0, transparent 1.4px),
+    radial-gradient(circle at 32% 63%, rgba(255,255,255,0.5) 0, transparent 1.3px),
+    radial-gradient(circle at 54% 52%, rgba(255,255,255,0.6) 0, transparent 1.5px),
+    radial-gradient(circle at 76% 60%, rgba(255,255,255,0.45) 0, transparent 1.4px),
+    radial-gradient(circle at 90% 50%, rgba(255,255,255,0.5) 0, transparent 1.3px),
+
+    radial-gradient(circle at 18% 82%, rgba(255,255,255,0.55) 0, transparent 1.4px),
+    radial-gradient(circle at 38% 90%, rgba(255,255,255,0.5) 0, transparent 1.3px),
+    radial-gradient(circle at 62% 86%, rgba(255,255,255,0.6) 0, transparent 1.5px),
+    radial-gradient(circle at 84% 78%, rgba(255,255,255,0.45) 0, transparent 1.4px);
+  opacity: 0.7;
+}
+
+
+/* Esfera de cristal con un solo destello exterior */
+.manifest-orb {
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  position: relative;
+  margin: 0 auto 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(circle at 50% 50%, transparent 0%, transparent 62%, rgba(255, 220, 170, 0.4) 80%, transparent 100%);
+  box-shadow:
+    0 0 28px rgba(255, 215, 170, 0.65);  /* único destello externo */
+}
+
+/* Logo dentro de la esfera, sin brillo exagerado */
+.manifest-orb img {
+  width: 150px;
+  filter: none;
+}
+
+
+@keyframes particlesUp {
+  from { transform: translateY(0); }
+  to { transform: translateY(-140px); }
+}
+
+/* Botón metálico dorado */
+.golden-button {
+  width: 100%;
+  max-width: 420px;
+  padding: 14px 20px;
+  border-radius: 40px;
+  font-family: "Times New Roman", serif;
+  font-size: 1.1rem;
+  letter-spacing: 0.05em;
+  border: 1px solid #ffd98a;
+  color: #fffbe5;
+  background: linear-gradient(135deg, #7a4d20, #cfa15e);
+  box-shadow:
+    0 0 14px rgba(255,220,150,0.7),
+    inset 0 0 12px rgba(255,240,200,0.4);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.golden-button:hover {
+  transform: translateY(-2px) scale(1.01);
+  box-shadow:
+    0 0 22px rgba(255,240,190,0.85),
+    inset 0 0 20px rgba(255,230,180,0.6);
+}
+
+/* ========================= */
+/*   PANTALLA 6 – WORKSPACE  */
+/* ========================= */
+
+.workspace-background {
+  min-height: 100vh;
+  background: #050508;  /* negro soberano puro */
+  position: relative;
+  overflow: hidden;
+  padding: 48px 0 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.workspace-container {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+/* HEADER: logo + textos */
+.workspace-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+/* Logo limpio, sin aro ni esfera en el workspace */
+.workspace-logo-big {
+  margin-bottom: 22px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+  border: none;
+  background: none;
+  box-shadow: none;
+  width: auto;
+  height: auto;
+}
+
+.workspace-logo-big img {
+  width: 160px;  /* ajusta el tamaño que prefieras */
+  max-width: 70%;
+  opacity: 0.98;
+}
+
+
+.workspace-header-title {
+  font-family: "Times New Roman", serif;
+  font-size: 1.4rem;
+  color: #f5e4c3;
+  line-height: 1.5;
+  margin-bottom: 6px;
+}
+
+.workspace-header-subtitle {
+  font-family: "Times New Roman", serif;
+  font-size: 0.95rem;
+  color: #e9d4b3;
+}
+
+/* GRID DE TARJETAS */
+.workspace-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin: 34px auto 26px;
+  max-width: 720px;
+}
+
+@media (max-width: 768px) {
+  .workspace-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Tarjeta de lujo oro rosado */
+.workspace-card-luxury {
+  border-radius: 22px;
+  padding: 18px 20px;
+  cursor: pointer;
+  background: radial-gradient(circle at 20% 0%,
+      rgba(255, 204, 178, 0.16) 0%,
+      rgba(16, 10, 8, 0.98) 45%,
+      rgba(5, 3, 3, 1) 100%);
+  border: 1px solid rgba(255, 177, 145, 0.7); /* oro rosado */
+  color: #f8e9d9;
+  font-family: "Times New Roman", serif;
+  font-size: 0.95rem;
+  box-shadow:
+    0 0 14px rgba(255,177,145,0.4),
+    0 0 26px rgba(255,150,120,0.25);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  text-align: left;
+}
+
+.workspace-card-luxury:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255,205,185,0.95);
+  box-shadow:
+    0 0 24px rgba(255,205,185,0.7),
+    0 0 42px rgba(255,160,130,0.6);
+}
+
+.workspace-card-title {
+  font-size: 1.05rem;
+  margin-bottom: 6px;
+}
+
+.workspace-card-sub {
+  font-size: 0.83rem;
+  opacity: 0.85;
+}
+
+/* Tarjeta de “Continuar desarrollando” ocupa todo el ancho */
+.workspace-card-luxury.full-width {
+  grid-column: 1 / -1;
+}
+
+/* BOTÓN INFERIOR */
+.workspace-main-button {
+  border-radius: 999px;
+  border: 1px solid #ffd87c;
+  padding: 11px 30px;
+  background: linear-gradient(135deg, #3b2411, #af7a37);
+  color: #fff3d5;
+  font-size: 0.9rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  box-shadow:
+    0 0 18px rgba(255, 210, 150, 0.7),
+    0 0 30px rgba(255, 200, 140, 0.45);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.workspace-main-button:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 0 24px rgba(255, 220, 170, 0.9),
+    0 0 40px rgba(255, 210, 150, 0.7);
+}
+
+/* FRASE FINAL */
+.workspace-footer-text {
+  margin-top: 30px;
+  font-family: "Times New Roman", serif;
+  font-size: 1.05rem;
+  color: #f3dfbd;
+}
+
+/* ========================= */
+/*   PANTALLA 8 – CHAT      */
+/* ========================= */
+
+.chat-page-background {
+  min-height: 100vh;
+  background: #050508; /* negro soberano */
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  padding: 40px 0;
+}
+
+.chat-page-container {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Header con logo y contexto */
+.chat-page-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  text-align: center;
+}
+
+.chat-page-logo {
+  width: 150px;
+  max-width: 60%;
+  margin-bottom: 8px;
+}
+
+.chat-page-title {
+  font-family: "Times New Roman", serif;
+  font-size: 1.5rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #f5e4c3;
+  margin-bottom: 6px;
+}
+
+.chat-page-description {
+  font-size: 0.95rem;
+  color: #f0ddba;
+  max-width: 540px;
+  margin: 0 auto;
+}
+
+/* Pill con nombre del proyecto */
+.chat-page-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 214, 160, 0.6);
+  padding: 4px 12px;
+  font-size: 0.8rem;
+  color: #f3ddb6;
+  margin-bottom: 8px;
+}
+
+/* Sección del chat (usa el .chat-container que ya tienes) */
+.chat-page-main {
+  max-width: 900px;
+  margin: 0 auto;
+}
