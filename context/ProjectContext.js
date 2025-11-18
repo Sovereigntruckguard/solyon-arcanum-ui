@@ -6,11 +6,7 @@ const ProjectContext = createContext(null);
 
 const STORAGE_KEY = "arcanum-projects-v1";
 
-const DEFAULT_PROJECTS = [
-  { id: uuid(), name: "Fortuna", type: "externo", createdAt: Date.now() },
-  { id: uuid(), name: "Dragon Code", type: "externo", createdAt: Date.now() },
-  { id: uuid(), name: "Infinity", type: "externo", createdAt: Date.now() }
-];
+const DEFAULT_PROJECTS = [];
 
 export function ProjectProvider({ children }) {
   const [projects, setProjects] = useState([]);

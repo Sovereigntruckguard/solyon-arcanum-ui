@@ -19,7 +19,7 @@ export default function NewProjectWizard() {
     // actualizamos la URL con el nuevo projectId
     router.replace({
       pathname: router.pathname,
-      query: { projectId: project.id }
+      query: { projectId: project.id },
     });
 
     return project.id;
@@ -34,8 +34,8 @@ export default function NewProjectWizard() {
         mode: pillarId, // intencion | estructura | crono | firma
         plane: "externo",
         projectId: id,
-        fromWizard: "1"
-      }
+        fromWizard: "1",
+      },
     });
   };
 
@@ -56,7 +56,7 @@ export default function NewProjectWizard() {
             zIndex: 1,
             display: "flex",
             flexDirection: "column",
-            alignItems: "center"
+            alignItems: "center",
           }}
         >
           {/* Logo y texto */}
@@ -67,28 +67,17 @@ export default function NewProjectWizard() {
               style={{
                 width: "160px",
                 maxWidth: "60%",
-                margin: "0 auto 10px",
-                display: "block"
+                margin: "0 auto 22px",
+                display: "block",
               }}
             />
-            <h1
-              style={{
-                fontFamily: "'Times New Roman', serif",
-                fontSize: "2rem",
-                letterSpacing: "0.22em",
-                textTransform: "uppercase",
-                color: "#f8e2b7",
-                marginBottom: "14px"
-              }}
-            >
-              ARCANUM
-            </h1>
+
             <p
               style={{
                 fontFamily: "'Times New Roman', serif",
                 fontSize: "1rem",
                 color: "#f6e1b9",
-                lineHeight: 1.7
+                lineHeight: 1.7,
               }}
             >
               Toda creación inicia en el silencio interior.
@@ -174,7 +163,7 @@ export default function NewProjectWizard() {
                 style={{
                   fontFamily: "'Times New Roman', serif",
                   fontSize: "0.95rem",
-                  color: "#f3ddb3"
+                  color: "#f3ddb3",
                 }}
               >
                 El universo responderá a tu palabra.
@@ -192,7 +181,7 @@ export default function NewProjectWizard() {
             width: "100%",
             textAlign: "center",
             position: "relative",
-            zIndex: 1
+            zIndex: 1,
           }}
         >
           <p
@@ -200,7 +189,7 @@ export default function NewProjectWizard() {
               fontFamily: "'Times New Roman', serif",
               fontSize: "1.05rem",
               color: "#f4dfb2",
-              opacity: 0.98
+              opacity: 0.98,
             }}
           >
             Crear no es planear, es recordar lo que ya existe dentro de ti.

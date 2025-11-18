@@ -12,7 +12,7 @@ export default function Home() {
           margin: "0 auto",
           textAlign: "center",
           paddingTop: "42px",
-          paddingBottom: "40px"
+          paddingBottom: "40px",
         }}
       >
         {/* TEXTO GUÍA SUPERIOR PEQUEÑO */}
@@ -22,18 +22,17 @@ export default function Home() {
             letterSpacing: "0.18em",
             textTransform: "uppercase",
             opacity: 0.7,
-            marginBottom: "10px"
+            marginBottom: "10px",
           }}
         >
           Tu conciencia se divide para ordenarse.
         </p>
 
-        {/* LOGO CENTRAL – ANIMACIÓN MUY SUAVE */}
+        {/* LOGO CENTRAL – SIN ANIMACIÓN */}
         <div
-          className="logo-orbit"
           style={{
             width: "100%",
-            marginBottom: "14px"
+            marginBottom: "14px",
           }}
         >
           <img
@@ -43,7 +42,7 @@ export default function Home() {
               width: "300px",
               maxWidth: "85%",
               margin: "0 auto",
-              display: "block"
+              display: "block",
             }}
           />
         </div>
@@ -56,7 +55,7 @@ export default function Home() {
             letterSpacing: "0.03em",
             color: "#f8e1b2",
             marginTop: "18px",
-            marginBottom: "50px"
+            marginBottom: "50px",
           }}
         >
           ¿Qué plano deseas habitar hoy?
@@ -68,12 +67,12 @@ export default function Home() {
             display: "flex",
             justifyContent: "space-between",
             gap: "56px",
-            marginBottom: "48px"
+            marginBottom: "48px",
           }}
         >
           {/* VIDA INTERNA · VIDA DIARIA */}
-          <Link href="/plane/internal">
-            <div style={{ cursor: "pointer" }}>
+          <Link href="/plane/internal" prefetch legacyBehavior passHref>
+            <a style={{ textDecoration: "none", cursor: "pointer" }}>
               <div
                 style={{
                   width: "135px",
@@ -86,7 +85,7 @@ export default function Home() {
                     "0 0 30px rgba(255,160,130,0.75), inset 0 0 26px rgba(255,230,210,0.65)",
                   display: "flex",
                   alignItems: "center",
-                  justifyContent: "center"
+                  justifyContent: "center",
                 }}
                 className="sphere-hover"
               >
@@ -95,8 +94,9 @@ export default function Home() {
                   style={{
                     width: "70px",
                     height: "70px",
-                    opacity: 0.98
+                    opacity: 0.98,
                   }}
+                  alt="Vida interna"
                 />
               </div>
 
@@ -105,7 +105,7 @@ export default function Home() {
                   fontFamily: "'Times New Roman', serif",
                   fontSize: "1.18rem",
                   color: "#f7e7c5",
-                  marginBottom: "4px"
+                  marginBottom: "4px",
                 }}
               >
                 Vida Interna
@@ -113,12 +113,12 @@ export default function Home() {
               <div style={{ fontSize: "0.9rem", opacity: 0.86 }}>
                 Hábitos, emociones, bienestar, entorno.
               </div>
-            </div>
+            </a>
           </Link>
 
           {/* VIDA EXTERNA · VIDA LABORAL */}
-          <Link href="/plane/external">
-            <div style={{ cursor: "pointer" }}>
+          <Link href="/plane/external" prefetch legacyBehavior passHref>
+            <a style={{ textDecoration: "none", cursor: "pointer" }}>
               <div
                 style={{
                   width: "135px",
@@ -131,7 +131,7 @@ export default function Home() {
                     "0 0 30px rgba(255,225,150,0.8), inset 0 0 26px rgba(255,245,205,0.7)",
                   display: "flex",
                   alignItems: "center",
-                  justifyContent: "center"
+                  justifyContent: "center",
                 }}
                 className="sphere-hover"
               >
@@ -140,8 +140,9 @@ export default function Home() {
                   style={{
                     width: "70px",
                     height: "70px",
-                    opacity: 0.98
+                    opacity: 0.98,
                   }}
+                  alt="Vida externa"
                 />
               </div>
 
@@ -150,7 +151,7 @@ export default function Home() {
                   fontFamily: "'Times New Roman', serif",
                   fontSize: "1.18rem",
                   color: "#f7e7c5",
-                  marginBottom: "4px"
+                  marginBottom: "4px",
                 }}
               >
                 Vida Externa
@@ -158,7 +159,7 @@ export default function Home() {
               <div style={{ fontSize: "0.9rem", opacity: 0.86 }}>
                 Proyectos, ideas, metas, ejecución.
               </div>
-            </div>
+            </a>
           </Link>
         </div>
 
@@ -168,7 +169,7 @@ export default function Home() {
             fontSize: "1.05rem",
             marginTop: "12px",
             fontFamily: "'Times New Roman', serif",
-            opacity: 0.94
+            opacity: 0.94,
           }}
         >
           Equilibrar tus mundos es recordar quién los habita.

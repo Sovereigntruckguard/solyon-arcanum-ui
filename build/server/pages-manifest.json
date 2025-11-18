@@ -1,13 +1,1 @@
-{
-  "/_app": "pages/_app.js",
-  "/_error": "pages/_error.js",
-  "/_document": "pages/_document.js",
-  "/plane/external": "pages/plane/external.js",
-  "/": "pages/index.js",
-  "/chat": "pages/chat.js",
-  "/projects/[projectId]/created": "pages/projects/[projectId]/created.js",
-  "/plane/internal": "pages/plane/internal.js",
-  "/projects/new/intro": "pages/projects/new/intro.js",
-  "/workspace/[projectId]": "pages/workspace/[projectId].js",
-  "/projects/new/wizard": "pages/projects/new/wizard.js"
-}
+{"/_app":"pages/_app.js","/_error":"pages/_error.js","/guide":"pages/guide.html","/":"pages/index.html","/plane/external":"pages/plane/external.html","/projects/new/intro":"pages/projects/new/intro.html","/chat":"pages/chat.html","/plane/internal":"pages/plane/internal.html","/projects/new/wizard":"pages/projects/new/wizard.html","/workspace/[projectId]":"pages/workspace/[projectId].html","/projects/[projectId]/created":"pages/projects/[projectId]/created.html","/_document":"pages/_document.js","/404":"pages/404.html"}
